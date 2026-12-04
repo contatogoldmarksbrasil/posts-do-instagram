@@ -50,6 +50,15 @@ Pendente:
   Quando tiver a chave, gerar a narração por lá no lugar do Piper (resto do fluxo é igual).
 - Música/efeitos: trilha é sintetizada (trilha.py); se o usuário mandar trilha própria, usar a dele.
 
+## Economia de tokens (vale para TODAS as conversas)
+- Toda conversa já começa no modo econômico (skill `token-saver`); não precisa o usuário pedir.
+- Respostas curtas e diretas, sem repetir o que já foi dito, sem resumo longo no final.
+- Ler só o trecho necessário dos arquivos (não abrir arquivo inteiro à toa).
+- Quando a conversa ficar longa ou mudar de assunto, avisar em 1 linha: "sugiro /clear"
+  (ou /compact para seguir na mesma tarefa). Antes, registrar o essencial aqui no CLAUDE.md.
+- Limite real: a cada mensagem o Claude recebe a conversa inteira desde o último /clear;
+  nenhuma skill muda isso. O que economiza é conversa curta + /clear entre tarefas.
+
 ## Registro de conversas
 - **25/11/2026** — Usuário perguntou quais skills seriam necessárias para editar vídeo do zero
   (decupagem, legenda, cor, música, efeito sonoro, motion). Resposta: nenhuma skill de vídeo
@@ -63,3 +72,6 @@ Pendente:
 - **27/11/2026** — Instalada a skill `find-skills` (vercel-labs/skills) para buscar/instalar skills
   do ecossistema `npx skills` (skills.sh). Copiada para `.claude/skills/find-skills/` para persistir
   entre sessões (instalação global `-g` some quando o container é apagado).
+- **04/12/2026** — Usuário pediu para não reler a conversa toda a cada comando. Explicado que é
+  impossível; ativado o modo econômico (`token-saver`) como regra fixa em todas as conversas
+  (seção "Economia de tokens").
