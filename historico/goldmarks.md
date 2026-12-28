@@ -48,3 +48,4 @@
 | 24/12/2026 13h23 | Natal: agradecimento aos clientes ("Obrigado por confiar a sua marca a nós") — data festiva | Formato: presente embrulhado — papel preto com setas da logo, fita e laço dourados, etiqueta creme "De/Para" com título, mensagem e pílula preta "Feliz Natal e boas festas!" | media id 18056936960821251 |
 | 25/12/2026 12h00 | Feliz Natal: toda marca começa com alguém que acreditou — data festiva | Formato: foto cheia de árvore preta com enfeites dourados à direita, título grande à esquerda | media id 18119485235335794 |
 | 28/12/2026 08h00 | Planejar o registro em janeiro de 2027 (pesquisa, classe, pedido, RPI) | Formato: agenda espiral com calendário de janeiro e 4 compromissos, fundo preto | media id 18215375629367162 |
+| 28/12/2026 12h00 | Nome próprio/sobrenome como marca (art. 124 XV e XVI: terceiros só com autorização) | Formato: crachá com cordão + 3 cartões, fundo dourado | media id 18120135467122686 |
