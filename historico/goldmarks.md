@@ -50,3 +50,4 @@
 | 28/12/2026 08h00 | Planejar o registro em janeiro de 2027 (pesquisa, classe, pedido, RPI) | Formato: agenda espiral com calendário de janeiro e 4 compromissos, fundo preto | media id 18215375629367162 |
 | 28/12/2026 12h00 | Nome próprio/sobrenome como marca (art. 124 XV e XVI: terceiros só com autorização) | Formato: crachá com cordão + 3 cartões, fundo dourado | media id 18120135467122686 |
 | 28/12/2026 18h00 | Mudança de logo exige novo pedido (risco de caducidade, art. 143) | Formato: galeria com dois quadros de moldura dourada, fundo creme | media id 17989585131169522 |
+| 31/12/2026 12h00 | Agradecimento aos clientes pelo ano e pela confiança — data festiva | Formato: certificado de gratidão com selo dourado e confetes, fundo preto | media id 18028897544715241 |
